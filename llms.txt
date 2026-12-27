@@ -1,0 +1,36 @@
+# Tegion Tempany
+
+> Empresa brasileira de software SaaS por mensalidade fixa e automação para negócios locais. Sediada no Rio de Janeiro (RJ), atende empresas de todo o Brasil.
+
+- Site oficial: https://tegion.com.br/
+- WhatsApp / Telefone: +55 (21) 97376-9990
+- E-mail: contato.tegion@gmail.com
+- Localização: Rio de Janeiro, RJ - Brasil
+
+## Sistemas Prontos (Assinatura Mensal)
+
+### AgendaAI
+- Categoria: Sistema de agendamento online (Web, self-service na nuvem)
+- Ideal para: Barbearias, salões, clínicas, estética e consultórios
+- Diferenciais: Link exclusivo de agendamento 24h por dia, gestão de profissionais, horários e bloqueios, acesso imediato após assinatura mensal.
+
+### SaaS Delivery
+- Categoria: Plataforma de cardápio digital e delivery próprio (Web, na nuvem)
+- Ideal para: Pizzarias, hamburguerias, lanchonetes, açaiterias e restaurantes
+- Diferenciais: Mensalidade fixa com **zero comissão por pedido**, painel de pedidos em tempo real, gestão de adicionais e taxas de entrega, ativação assistida.
+
+### Mini-Shop
+- Categoria: Sistema de frente de caixa (PDV) e controle de estoque local (Windows)
+- Ideal para: Mercadinhos, lojas de roupas, conveniências, pet shops e comércios locais
+- Diferenciais: Instalado diretamente no computador do cliente, funcionando mesmo quando a internet oscila ou cai; controle de vendas, produtos, estoque, caixa e suporte mensal.
+
+## Serviços Sob Medida
+- Automação de WhatsApp
+- Chatbots com Inteligência Artificial (24h)
+- Landing Pages e Apps Web
+- Integração de Sistemas (CRM, planilhas, webhooks e APIs)
+
+## Modelo de Atendimento e Pagamento
+- Cobrança: Assinatura mensal transparente, sem comissão por venda no Delivery.
+- Suporte: Atendimento direto e humanizado pelo WhatsApp (21) 97376-9990 ou e-mail contato.tegion@gmail.com.
+- Área de atendimento: Rio de Janeiro (RJ) e todo o Brasil (remotamente).
